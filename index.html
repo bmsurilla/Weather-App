@@ -3,9 +3,79 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>weather app</title>
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.1.2/dist/axios.min.js"></script>
+    <link rel="stylesheet" href="style.css" type="text/css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <h1>Hello Git!</h1>
+    <div class="container">
+      <header>
+        <form class="form" id="city-form">
+          <input
+            type="text"
+            placeholder="enter a city..."
+            class="enter-city"
+            id="city-input"
+          />
+          <input type="submit" value="search" class="search" />
+        </form>
+        <h1 class="city" id="city">Vienna</h1>
+        <p class="today">
+          <span id="date">Wednesday 12:14</span>, cloudy
+          <br />
+          Humidity: <span class="humidity-today"><strong>66%</strong></span
+          >, Wind: <span class="wind-today"><strong>14.8km/h</strong></span>
+          <br />
+        </p>
+        <div class="temp-today">
+          <span class="temp-icon">☁️</span
+          ><span class="temp-value" id="current-temp">11</span
+          ><span class="temp-unit">°C</span>
+        </div>
+      </header>
+      <!-- <section>
+        <ul class="forecast">
+          <li>
+            Thu 🌥️
+            <br />
+            <strong>12°C</strong> - 2°C
+          </li>
+          <li>
+            Fri ☀️
+            <br />
+            <strong>12°C</strong> - 1°C
+          </li>
+          <li>
+            Sat ☀️
+            <br />
+            <strong>15°C</strong> - 8°C
+          </li>
+          <li>
+            Sun ☀️
+            <br />
+            <strong>16°C</strong> - 7°C
+          </li>
+          <li>
+            Mon 🌥️
+            <br />
+            <strong>13°C</strong> - 9°C
+          </li>
+        </ul>
+      </section> -->
+      <footer>
+        <hr />
+        This project was coded by
+        <a href="" target="_blank">Bea-Marie </a>and is
+        <a href="" target="_blank">open-sourced on GitHub </a>and hosted on
+        <a href="" target="_blank">Netify.</a>
+      </footer>
+    </div>
+    <script src="index.js"></script>
   </body>
 </html>

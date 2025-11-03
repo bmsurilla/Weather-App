@@ -1,0 +1,98 @@
+.lexend- < uniquifier > {
+  font-family: "Lexend", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+body {
+  font-family: lexend;
+  background-color: #f7ede2;
+}
+.container {
+  max-width: 45%;
+  min-width: 600px;
+  background-color: #ffffffb4;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px #84a59d53;
+  display: block;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.form {
+  position: relative;
+  top: 25px;
+}
+.enter-city {
+  font-size: 15px;
+  padding: 20px 5px;
+  width: 72%;
+  background-color: #f5cac376;
+  border: 2px solid #f5cac3;
+  border-radius: 10px;
+  color: rgb(0, 0, 0);
+  margin: 0px 5px 0px 25px;
+}
+.search {
+  font-size: 15px;
+  padding: 20px 10px;
+  background-color: #f5cac3;
+  border: 2px solid #f5cac3;
+  color: #757575;
+  border-radius: 10px;
+  transition: 200ms ease-in-out;
+}
+.search:hover {
+  background-color: #f28482;
+  border: 2px solid #f28482;
+  color: #757575;
+}
+.temp-today {
+  font-weight: bolder;
+  font-size: 60px;
+  text-align: right;
+  position: relative;
+  bottom: 75px;
+  right: 30px;
+}
+.temp-icon {
+  font-size: smaller;
+}
+.temp-unit {
+  font-size: 22.92px;
+  position: relative;
+  bottom: 27px;
+  font-weight: 400;
+}
+.city,
+.today {
+  text-align: left;
+  position: relative;
+  top: 50px;
+  left: 25px;
+}
+.city {
+  font-size: 45px;
+  font-weight: bolder;
+  margin-bottom: 0px;
+}
+.today {
+  margin-top: 0px;
+  color: #a799b7;
+}
+.wind-today,
+.humidity-today {
+  color: #f28482;
+}
+footer {
+  margin: 0px 25px;
+  padding-bottom: 25px;
+  font-size: small;
+  color: #757575;
+}
+a {
+  color: #79668f;
+  transition: 200ms ease-in-out;
+}
+a:hover {
+  color: #f6bd60;
+}
