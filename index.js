@@ -1,5 +1,3 @@
-import axios from "axios";
-
 function displayTemp(response) {
   let currentTemp = document.querySelector("#current-temp");
   let temperature = Math.round(response.data.temperature.current);
